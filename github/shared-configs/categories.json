@@ -1,0 +1,684 @@
+{
+  "categories": [
+    {
+      "id": "psychology",
+      "name": "Human Psychology & Behavior",
+      "hindiName": "मानव मनोविज्ञान और व्यवहार",
+      "description": "Decode human behavior patterns and mental processes",
+      "order": 1,
+      "subCategories": [
+        {
+          "id": "dark-psychology",
+          "name": "Dark Psychology",
+          "hindiName": "डार्क साइकोलॉजी",
+          "description": "Manipulation techniques people use daily",
+          "episodes": 10,
+          "topics": [
+            "Gaslighting kaise kaam karti hai",
+            "Emotional blackmail ke 5 chehre",
+            "Manipulation ke 7 signs",
+            "Love bombing: Pyar ya phasaav",
+            "Toxic log energy kaise churate hain",
+            "Narcissist ki pehchan kaise karein",
+            "Guilt tripping se kaise bachein",
+            "Passive-aggressive behavior samajhna",
+            "Trauma bonding kya hai",
+            "Toxic workplace se kaise nikle"
+          ]
+        },
+        {
+          "id": "life-hacks-psychology",
+          "name": "Life Hacks Psychology",
+          "hindiName": "लाइफ हैक्स मनोविज्ञान",
+          "description": "Practical psychological tricks for daily life",
+          "episodes": 10,
+          "topics": [
+            "Baat maanwane ka psychology",
+            "Interview mein select hone ke tarike",
+            "First impression kaise banaye",
+            "Logon ko apni taraf kaise karein",
+            "Negotiation ke psychology tricks",
+            "Memory improve karne ke tarike",
+            "Decision making ke shortcuts",
+            "Social anxiety kaise kam karein",
+            "Confidence dikhane ke tarike",
+            "Influence kaise badhayein"
+          ]
+        },
+        {
+          "id": "behavioral-psychology",
+          "name": "Behavioral Psychology",
+          "hindiName": "व्यवहार मनोविज्ञान",
+          "description": "Habit formation and behavioral conditioning",
+          "episodes": 10,
+          "topics": [
+            "Aadatein kaise badlein",
+            "Dopamine detox kya hai",
+            "Reward-punishment psychology",
+            "Procrastination ka ilaj",
+            "Willpower kaise badhayein",
+            "Behavioral conditioning samajhna",
+            "Triggers aur habits",
+            "Addiction kaise hoti hai",
+            "Self-control ke techniques",
+            "Mindfulness ka asli matlab"
+          ]
+        },
+        {
+          "id": "body-language",
+          "name": "Body Language Secrets",
+          "hindiName": "बॉडी लैंग्वेज सीक्रेट्स",
+          "description": "Non-verbal communication and lie detection",
+          "episodes": 10,
+          "topics": [
+            "Jhooth pakadne ke signals",
+            "Confidence kaise dikhayein",
+            "Handshake ka matlab",
+            "Eye contact ka importance",
+            "Posture aur personality",
+            "Micro-expressions samajhna",
+            "Power poses ka asar",
+            "Personal space ka matlab",
+            "Gestures ki bhasha",
+            "Facial expressions decode karna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "name": "Hidden Historical Truths",
+      "hindiName": "इतिहास की छुपी सच्चाई",
+      "description": "Reveal untold or suppressed historical narratives",
+      "order": 2,
+      "subCategories": [
+        {
+          "id": "untold-school-history",
+          "name": "Untold School History",
+          "hindiName": "वो सच जो स्कूलों में नहीं पढ़ाए",
+          "description": "Curriculum gaps and biases in education",
+          "episodes": 10,
+          "topics": [
+            "Gandhi ji ke bare mein kya nahi bataya",
+            "1857: Asli kahani",
+            "Partition ke anjaane sach",
+            "British education system critique",
+            "Real vs textbook history",
+            "Dalit history ko kyun chhupaya",
+            "Women in freedom struggle",
+            "Tribal contributions to India",
+            "Economic exploitation by British",
+            "History rewriting ka khel"
+          ]
+        },
+        {
+          "id": "historical-conspiracies",
+          "name": "Historical Conspiracies",
+          "hindiName": "ऐतिहासिक षड्यंत्र",
+          "description": "Documented historical manipulations",
+          "episodes": 10,
+          "topics": [
+            "Kohinoor ka asli malik kaun",
+            "Taj Mahal: Waqf board ka sach",
+            "Netaji Subhash ka mystery",
+            "Lal Bahadur Shastri ki maut",
+            "Homi Bhabha ka accident",
+            "Declassified documents kya batate hain",
+            "CIA aur India",
+            "KGB ke Indian connections",
+            "Political assassinations ke peeche",
+            "Hidden treasures of India"
+          ]
+        },
+        {
+          "id": "real-kings",
+          "name": "Real Stories of Kings",
+          "hindiName": "राजाओं की असली कहानियां",
+          "description": "Beyond glorified narratives",
+          "episodes": 10,
+          "topics": [
+            "Akbar: Great ya clever",
+            "Shivaji ke gupt raaz",
+            "Tipu Sultan: Villain ya hero",
+            "Rani Laxmi Bai ki asli kahani",
+            "Maharana Pratap ke myths",
+            "Ashoka: Violent se peaceful kaise bane",
+            "Chhatrapati Shahu Maharaj",
+            "Raja Raja Cholan ka empire",
+            "Krishnadevaraya ki duniya",
+            "Forgotten kings of India"
+          ]
+        },
+        {
+          "id": "freedom-struggle",
+          "name": "Unknown Freedom Struggle",
+          "hindiName": "स्वतंत्रता संग्राम के अनसुने पहलू",
+          "description": "Forgotten freedom fighters and movements",
+          "episodes": 10,
+          "topics": [
+            "Bhagat Singh ke aakhri khat",
+            "INA ke women warriors",
+            "Revolutionaries jo bhool gaye",
+            "Peasant movements ka role",
+            "Tribal revolts against British",
+            "Regional freedom fighters",
+            "Underground movements",
+            "Gadar Party ka yogdan",
+            "Non-violent resistance ke alawa",
+            "Freedom struggle ke economic aspects"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "Politics Decoded",
+      "hindiName": "राजनीति का खेल",
+      "description": "Expose political machinery and voter psychology",
+      "order": 3,
+      "subCategories": [
+        {
+          "id": "vote-bank",
+          "name": "Vote Bank Psychology",
+          "hindiName": "वोट बैंक की साइकोलॉजी",
+          "description": "Caste and religion manipulation",
+          "episodes": 10,
+          "topics": [
+            "Hindu-Muslim vote ka hisaab",
+            "Dalit vote ka dhandha",
+            "Caste politics kaise kaam karti hai",
+            "Fear-based campaigning",
+            "Identity politics mechanics",
+            "Vote bank consolidation ke tarike",
+            "Polarization ka business",
+            "Minority appeasement ka sach",
+            "Upper caste vote ki strategy",
+            "Regional vote bank dynamics"
+          ]
+        },
+        {
+          "id": "scheme-intent",
+          "name": "Real Intent Behind Schemes",
+          "hindiName": "स्कीमों का असली मकसद",
+          "description": "Election timing and beneficiary selection",
+          "episodes": 10,
+          "topics": [
+            "Free bijli: Paison ka khel",
+            "PM Awas: Gareeb ya vote",
+            "Loan waiver ka asli fayda kisko",
+            "Subsidy ke peeche ki politics",
+            "Scheme announcement ka timing",
+            "Direct benefit transfer ka game",
+            "Ration scheme se vote bank",
+            "Pension schemes ka target",
+            "Employment schemes ka reality",
+            "Infrastructure projects ka timing"
+          ]
+        },
+        {
+          "id": "leader-manipulation",
+          "name": "Leader Manipulation",
+          "hindiName": "नेताओं की मैनिपुलेशन ट्रिक्स",
+          "description": "Rhetoric analysis and body language",
+          "episodes": 10,
+          "topics": [
+            "Modi ke speech ka jaadu",
+            "Rahul Gandhi ki body language",
+            "Kejriwal ki common man image",
+            "Mamata ki Didi image",
+            "Thackeray ki brand building",
+            "Neta ka wardrobe selection",
+            "Speech writers ka role",
+            "Social media image crafting",
+            "Emotional manipulation in rallies",
+            "Promises vs delivery patterns"
+          ]
+        },
+        {
+          "id": "election-strategies",
+          "name": "Election Strategies",
+          "hindiName": "चुनावी रणनीतियां",
+          "description": "Campaign planning and booth management",
+          "episodes": 10,
+          "topics": [
+            "IT cell ka asli kaam",
+            "Booth capturing ka modern roop",
+            "Social media warfare",
+            "Ground-level booth management",
+            "Campaign planning secrets",
+            "Opposition research kya hota hai",
+            "Exit polls ka manipulation",
+            "Media management ka khel",
+            "Funding aur spending limits",
+            "Coalition building ki kala"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business Fundamentals",
+      "hindiName": "बिजनेस की बुनियाद",
+      "description": "Decode business systems and wealth creation",
+      "order": 4,
+      "subCategories": [
+        {
+          "id": "businessman-mindset",
+          "name": "Businessman Mindset",
+          "hindiName": "बिजनेसमैन माइंडसेट",
+          "description": "Risk calculation and opportunity identification",
+          "episodes": 10,
+          "topics": [
+            "Ambani sochte kaise hain",
+            "Risk Vs Gamble: Farq samajhna",
+            "Opportunity kaun pehchanta hai",
+            "Failure recovery psychology",
+            "Billionaire mindset secrets",
+            "Decision making under pressure",
+            "Long-term thinking ki importance",
+            "Competition ko kaise dekhein",
+            "Innovation ki aadat",
+            "Networking ka asli matlab"
+          ]
+        },
+        {
+          "id": "building-systems",
+          "name": "Building Systems",
+          "hindiName": "सिस्टम बनाना सीखो",
+          "description": "Delegation and automation",
+          "episodes": 10,
+          "topics": [
+            "McDonald's ka system",
+            "Chaiwala se CEO tak",
+            "Delegation ka importance",
+            "SOPs kaise banayein",
+            "Automation se growth",
+            "Scalability principles",
+            "Franchise model ka magic",
+            "Quality control systems",
+            "Hiring ka right way",
+            "Business processes documentation"
+          ]
+        },
+        {
+          "id": "money-works",
+          "name": "Money Works For You",
+          "hindiName": "पैसे काम करें आप नहीं",
+          "description": "Investment psychology and passive income",
+          "episodes": 10,
+          "topics": [
+            "Middle class ka paisa kahan jata hai",
+            "Rich dad poor dad: Asli samajh",
+            "Asset vs liability thinking",
+            "Passive income streams",
+            "Investment psychology",
+            "Compound interest ka jaadu",
+            "Real estate investment basics",
+            "Stock market ka mindset",
+            "Diversification strategy",
+            "Financial freedom ka rasta"
+          ]
+        },
+        {
+          "id": "startup-psychology",
+          "name": "Startup Psychology",
+          "hindiName": "स्टार्टअप साइकोलॉजी",
+          "description": "Founder mental health and investor relations",
+          "episodes": 10,
+          "topics": [
+            "Byju's ka rise aur fall",
+            "Shark Tank ke peeche ka sach",
+            "Founder burnout kaise rokein",
+            "Investor manipulation",
+            "Pivot decisions kaise lein",
+            "Startup culture building",
+            "Co-founder disputes",
+            "Valuation ka jhooth",
+            "Exit strategy planning",
+            "Startup failure se seekh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "Education System Exposed",
+      "hindiName": "स्टडी सिस्टम रिव्यू",
+      "description": "Critique and alternatives to traditional education",
+      "order": 5,
+      "subCategories": [
+        {
+          "id": "old-education-fails",
+          "name": "Why Old Education Fails",
+          "hindiName": "पुरानी पढ़ाई क्यों फेल है",
+          "description": "Rote learning critique and job market mismatch",
+          "episodes": 10,
+          "topics": [
+            "Engineer banke berozgar kyun",
+            "Marks ka jhooth",
+            "Rote learning ki problem",
+            "Job market mismatch",
+            "Creativity suppression",
+            "Exam pressure ka asar",
+            "Degree ki real value",
+            "Skills gap in graduates",
+            "Education inflation",
+            "Alternative learning methods"
+          ]
+        },
+        {
+          "id": "school-vs-life",
+          "name": "School vs Real Life",
+          "hindiName": "स्कूल vs रियल लाइफ",
+          "description": "Practical skills gap",
+          "episodes": 10,
+          "topics": [
+            "Tax kaise bharein: School mein kyun nahi",
+            "Relationship skills kahan seekhein",
+            "Financial literacy absence",
+            "Emotional intelligence neglect",
+            "Communication skills gap",
+            "Problem solving real world mein",
+            "Time management sikhao",
+            "Critical thinking ki kami",
+            "Entrepreneurship education",
+            "Life skills curriculum"
+          ]
+        },
+        {
+          "id": "real-education",
+          "name": "Real Education for Success",
+          "hindiName": "सक्सेस की असली पढ़ाई",
+          "description": "Self-learning and mentorship",
+          "episodes": 10,
+          "topics": [
+            "Bill Gates ne college kyun chhoda",
+            "YouTube se MBA",
+            "Self-learning methodologies",
+            "Mentorship importance",
+            "Learning from failures",
+            "Online courses ka fayda",
+            "Books se zyada kya chahiye",
+            "Practical experience ki value",
+            "Networking as education",
+            "Continuous learning mindset"
+          ]
+        },
+        {
+          "id": "routine-mastery",
+          "name": "Daily Routine Mastery",
+          "hindiName": "डेली रूटीन मास्टरी",
+          "description": "High-performer habits and time management",
+          "episodes": 10,
+          "topics": [
+            "4 baje wale ka sach",
+            "Successful log subah kya karte hain",
+            "Time management systems",
+            "Energy management vs time",
+            "Deep work ka concept",
+            "Productivity hacks",
+            "Morning routine importance",
+            "Sleep aur success",
+            "Exercise ka mental impact",
+            "Habits of top performers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "Society Reality",
+      "hindiName": "समाज का सच",
+      "description": "Analyze social structures and mobility",
+      "order": 6,
+      "subCategories": [
+        {
+          "id": "poverty-cycle",
+          "name": "Cycle of Poverty",
+          "hindiName": "गरीबी का चक्र",
+          "description": "Generational wealth transfer and scarcity mindset",
+          "episodes": 10,
+          "topics": [
+            "Gareeb gareeb kyun rehta hai",
+            "Middle class trap",
+            "Generational wealth transfer",
+            "Scarcity mindset",
+            "Institutional barriers",
+            "Education aur poverty",
+            "Health aur wealth gap",
+            "Social mobility challenges",
+            "Breaking poverty cycle",
+            "Government schemes ka asar"
+          ]
+        },
+        {
+          "id": "rich-society",
+          "name": "Secrets of Rich Society",
+          "hindiName": "अमीर समाज के रहस्य",
+          "description": "Network effects and information asymmetry",
+          "episodes": 10,
+          "topics": [
+            "Rich log aapas mein kaise madad karte hain",
+            "Elite clubs ka asli fayda",
+            "Network effects",
+            "Information asymmetry",
+            "Social capital utilization",
+            "Old money vs new money",
+            "Wealth preservation strategies",
+            "Elite education networks",
+            "Power dynamics",
+            "Invisible advantages"
+          ]
+        },
+        {
+          "id": "social-class",
+          "name": "Social Class Psychology",
+          "hindiName": "सोशल क्लास साइकोलॉजी",
+          "description": "Class-based behavior patterns and status signaling",
+          "episodes": 10,
+          "topics": [
+            "Naye ameer vs purane ameer",
+            "Angrezi bolne ka pressure",
+            "Class-based behavior patterns",
+            "Status signaling",
+            "Upward mobility tactics",
+            "Social climbing strategies",
+            "Class consciousness",
+            "Cultural capital",
+            "Breaking class barriers",
+            "Identity and class"
+          ]
+        },
+        {
+          "id": "breaking-system",
+          "name": "Breaking the System",
+          "hindiName": "ब्रेकिंग द सिस्टम",
+          "description": "Social mobility stories and ethical system hacking",
+          "episodes": 10,
+          "topics": [
+            "Reservation ka sahi istemal",
+            "Network bina success kaise mile",
+            "Social mobility stories",
+            "System hacking ethically",
+            "Creating your own table",
+            "Meritocracy myth",
+            "Privilege checking",
+            "Allyship importance",
+            "Institutional change",
+            "Grassroots movements"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication",
+      "name": "Communication Mastery",
+      "hindiName": "कम्युनिकेशन मास्टरी",
+      "description": "Master persuasion and presentation",
+      "order": 7,
+      "subCategories": [
+        {
+          "id": "presentation",
+          "name": "Presentation Psychology",
+          "hindiName": "प्रेजेंटेशन साइकोलॉजी",
+          "description": "Audience engagement and storytelling",
+          "episodes": 10,
+          "topics": [
+            "Steve Jobs ka presentation jaadu",
+            "PowerPoint se zyada kya chahiye",
+            "Audience engagement tactics",
+            "Storytelling structures",
+            "Visual persuasion",
+            "Opening aur closing impact",
+            "Body language on stage",
+            "Handling Q&A",
+            "Nervousness management",
+            "Persuasive speaking"
+          ]
+        },
+        {
+          "id": "less-education",
+          "name": "Less Education More Impact",
+          "hindiName": "कम पढ़े लिखे का जादू",
+          "description": "Street smart vs book smart",
+          "episodes": 10,
+          "topics": [
+            "Dhirubhai Ambani ki baat ka asar",
+            "Degree wale naukar, be-degree wale maalik",
+            "Street smart vs book smart",
+            "Practical wisdom dominance",
+            "Learning from observation",
+            "Experience ki value",
+            "Common sense ki kami",
+            "Real world intelligence",
+            "Entrepreneurial communication",
+            "Hustle culture"
+          ]
+        },
+        {
+          "id": "art-of-speaking",
+          "name": "Art of Speaking",
+          "hindiName": "बोलने की कला",
+          "description": "Voice modulation and persuasive language",
+          "episodes": 10,
+          "topics": [
+            "Salesman kaise bechte hain",
+            "No kaise badlein Yes mein",
+            "Voice modulation secrets",
+            "Persuasive language patterns",
+            "Handling objections",
+            "Active listening",
+            "Empathy in communication",
+            "Negotiation language",
+            "Public speaking fear",
+            "Impromptu speaking"
+          ]
+        },
+        {
+          "id": "impactful-writing",
+          "name": "Impactful Writing",
+          "hindiName": "प्रभावशाली लेखन",
+          "description": "Copywriting and social media engagement",
+          "episodes": 10,
+          "topics": [
+            "WhatsApp forward kaise viral hota hai",
+            "Email jisse reply zaroor aaye",
+            "Copywriting psychology",
+            "Social media engagement",
+            "Email persuasion",
+            "Headline writing",
+            "Storytelling in writing",
+            "Call-to-action optimization",
+            "Content that converts",
+            "Writing for different platforms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "life-reality",
+      "name": "Human Life Reality",
+      "hindiName": "इंसानी जिंदगी की हकीकत",
+      "description": "Brutal truths about life and success",
+      "order": 8,
+      "subCategories": [
+        {
+          "id": "success-lies",
+          "name": "Lies About Success",
+          "hindiName": "सक्सेस का झूठ",
+          "description": "Overnight success myth and hard work reality",
+          "episodes": 10,
+          "topics": [
+            "Luck matter karta hai ya nahi",
+            "10,000 hours rule: Poora sach",
+            "Overnight success myth",
+            "Hard work vs smart work reality",
+            "Luck vs preparation",
+            "Success stories ke peeche",
+            "Survivorship bias",
+            "Timing ka importance",
+            "Failure se success tak",
+            "Realistic goal setting"
+          ]
+        },
+        {
+          "id": "relations-marketplace",
+          "name": "Relations Marketplace",
+          "hindiName": "रिश्तों का बाजार",
+          "description": "Transactional relationships and value exchange",
+          "episodes": 10,
+          "topics": [
+            "Dost kaun kaam ke hain",
+            "Family ka emotional debt",
+            "Transactional relationships",
+            "Value exchange in bonds",
+            "When to cut off",
+            "Toxic relationships",
+            "Setting boundaries",
+            "Emotional investment",
+            "Relationship maintenance",
+            "Building genuine connections"
+          ]
+        },
+        {
+          "id": "emotional-manipulation",
+          "name": "Emotional Manipulation",
+          "hindiName": "भावनाओं की दुकानदारी",
+          "description": "Guilt tripping and trauma bonding",
+          "episodes": 10,
+          "topics": [
+            "Maa ka emotional atyachar",
+            "Toxic rishta kaise pehchanein",
+            "Guilt tripping mechanics",
+            "Love bombing patterns",
+            "Trauma bonding",
+            "Emotional blackmail",
+            "Setting emotional boundaries",
+            "Recognizing manipulation",
+            "Protecting yourself",
+            "Healthy relationship signs"
+          ]
+        },
+        {
+          "id": "real-living",
+          "name": "Real Way of Living",
+          "hindiName": "जीने का असली तरीका",
+          "description": "Minimalism and purpose over passion",
+          "episodes": 10,
+          "topics": [
+            "Retire hone ke baad kya",
+            "Zindagi mein kya zaroori hai",
+            "Minimalism and contentment",
+            "Purpose over passion",
+            "Deathbed regrets analysis",
+            "Work-life balance myth",
+            "Finding meaning",
+            "Simple living",
+            "Gratitude practice",
+            "Living intentionally"
+          ]
+        }
+      ]
+    }
+  ]
+}

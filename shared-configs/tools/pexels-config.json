@@ -1,0 +1,110 @@
+{
+  "api": {
+    "baseUrl": "https://api.pexels.com/videos/search",
+    "rateLimit": {
+      "requestsPerHour": 200,
+      "requestsPerMonth": 20000
+    }
+  },
+  "search": {
+    "defaultPerPage": 15,
+    "maxPerPage": 80,
+    "orientation": "landscape",
+    "size": "large"
+  },
+  "priorityQueue": [
+    {
+      "type": "nature",
+      "keywords": [
+        "morning sunrise india",
+        "peaceful forest",
+        "flowing river",
+        "mountain landscape"
+      ],
+      "maxUsage": 2
+    },
+    {
+      "type": "urban",
+      "keywords": [
+        "city night india",
+        "busy street mumbai",
+        "office building",
+        "traffic delhi"
+      ],
+      "maxUsage": 2
+    },
+    {
+      "type": "people",
+      "keywords": [
+        "thinking person",
+        "indian family dinner",
+        "office meeting",
+        "friends talking india"
+      ],
+      "maxUsage": 3
+    },
+    {
+      "type": "abstract",
+      "keywords": [
+        "light rays",
+        "water ripples",
+        "time lapse clouds",
+        "bokeh lights"
+      ],
+      "maxUsage": 2
+    }
+  ],
+  "sceneKeywords": {
+    "nature_morning": [
+      "morning sunrise india",
+      "peaceful nature morning",
+      "sunrise mountains"
+    ],
+    "office_tension": [
+      "office stress",
+      "corporate meeting",
+      "work pressure"
+    ],
+    "family_dining": [
+      "indian family dinner",
+      "family eating together",
+      "home dinner india"
+    ],
+    "phone_scrolling": [
+      "person using phone",
+      "social media scrolling",
+      "mobile addiction"
+    ],
+    "thinking_alone": [
+      "person thinking",
+      "contemplating window",
+      "alone thinking"
+    ],
+    "celebration": [
+      "people celebrating india",
+      "success celebration",
+      "happy moment"
+    ],
+    "dark_alley": [
+      "dark street night",
+      "mysterious alley",
+      "night shadows"
+    ],
+    "books_study": [
+      "books reading",
+      "studying books",
+      "library study"
+    ]
+  },
+  "duplicatePrevention": {
+    "enabled": true,
+    "hashAlgorithm": "md5",
+    "maxUsagePerAsset": 3,
+    "storage": "firestore"
+  },
+  "download": {
+    "timeout": 60,
+    "maxRetries": 3,
+    "chunkSize": 8192
+  }
+}

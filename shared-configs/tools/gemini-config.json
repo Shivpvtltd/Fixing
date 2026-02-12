@@ -1,0 +1,63 @@
+{
+  "model": "gemini-pro",
+  "generationConfig": {
+    "temperature": 0.7,
+    "maxOutputTokens": 4000,
+    "topP": 0.9,
+    "topK": 40
+  },
+  "safetySettings": [
+    {
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "BLOCK_MEDIUM_AND_ABOVE"
+    },
+    {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "BLOCK_MEDIUM_AND_ABOVE"
+    },
+    {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "BLOCK_MEDIUM_AND_ABOVE"
+    },
+    {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "BLOCK_MEDIUM_AND_ABOVE"
+    }
+  ],
+  "scriptGeneration": {
+    "targetWordCount": {
+      "min": 1800,
+      "max": 2200
+    },
+    "targetDuration": {
+      "min": 720,
+      "max": 900
+    },
+    "structure": {
+      "hook": {
+        "duration": "0-30s",
+        "words": "75-100"
+      },
+      "problemAgitation": {
+        "duration": "30-90s",
+        "words": "150-200"
+      },
+      "promise": {
+        "duration": "90-120s",
+        "words": "100-150"
+      },
+      "mainContent": {
+        "duration": "8-12m",
+        "words": "1200-1600"
+      },
+      "practicalTips": {
+        "duration": "2-3m",
+        "words": "300-400"
+      },
+      "conclusion": {
+        "duration": "1-2m",
+        "words": "200-300"
+      }
+    }
+  }
+}

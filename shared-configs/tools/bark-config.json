@@ -1,0 +1,56 @@
+{
+  "model": {
+    "name": "suno/bark",
+    "version": "v2",
+    "speaker": "v2/hi_speaker_0",
+    "sampleRate": 24000
+  },
+  "generation": {
+    "textTemperature": 0.7,
+    "waveformTemperature": 0.7,
+    "maxLength": 4000
+  },
+  "markers": {
+    "PAUSE-1": {
+      "duration": 1.0,
+      "description": "1 second silence (comma level)"
+    },
+    "PAUSE-2": {
+      "duration": 2.0,
+      "description": "2 seconds silence (end of sentence emphasis)"
+    },
+    "PAUSE-3": {
+      "duration": 3.0,
+      "description": "3 seconds silence (dramatic moment)"
+    },
+    "EMPHASIS": {
+      "description": "Speak louder and slower",
+      "volumeMultiplier": 1.3
+    },
+    "WHISPER": {
+      "description": "Soft, intimate tone",
+      "volumeMultiplier": 0.5
+    },
+    "EXCITED": {
+      "description": "Energetic, faster pace",
+      "volumeMultiplier": 1.2
+    },
+    "SERIOUS": {
+      "description": "Deep, authoritative tone",
+      "volumeMultiplier": 0.9
+    },
+    "QUESTION": {
+      "description": "Rising intonation at end"
+    }
+  },
+  "fallback": {
+    "enabled": true,
+    "engine": "gTTS",
+    "language": "hi"
+  },
+  "preprocessing": {
+    "removeSceneMarkers": true,
+    "preserveEmotionMarkers": true,
+    "maxSegmentLength": 200
+  }
+}

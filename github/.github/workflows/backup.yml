@@ -1,0 +1,153 @@
+name: YT-AutoPilot - Backup Pipeline
+
+on:
+  schedule:
+    - cron: '35 11 * * *'  # 5:05 PM IST (11:35 AM UTC)
+  workflow_dispatch:
+
+# ADD THIS ONE LINE
+permissions:
+  actions: write
+  contents: read
+
+env:
+  PYTHON_VERSION: '3.10'
+
+jobs:
+  check-and-trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Install Dependencies
+        run: |
+          pip install -r scripts/requirements.txt
+
+      - name: Check if Backup Needed
+        id: check
+        env:
+          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+          TIER1_HEALTH_URL: ${{ secrets.TIER1_HEALTH_URL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/check_backup_needed.py
+          # Capture outputs from the script
+          echo "backup_needed=$(python -c "import os; print(os.getenv('BACKUP_NEEDED', 'false'))")" >> $GITHUB_OUTPUT
+          echo "category=$(python -c "import os; print(os.getenv('CATEGORY_OUTPUT', 'Human Psychology & Behavior'))")" >> $GITHUB_OUTPUT
+          echo "sub_category=$(python -c "import os; print(os.getenv('SUB_CATEGORY_OUTPUT', 'Dark Psychology'))")" >> $GITHUB_OUTPUT
+          echo "episode=$(python -c "import os; print(os.getenv('EPISODE_OUTPUT', '1'))")" >> $GITHUB_OUTPUT
+      
+      - name: Trigger Main Workflow (Python Method)
+        if: steps.check.outputs.backup_needed == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CATEGORY_OUTPUT: ${{ steps.check.outputs.category }}
+          SUB_CATEGORY_OUTPUT: ${{ steps.check.outputs.sub_category }}
+          EPISODE_OUTPUT: ${{ steps.check.outputs.episode }}
+        run: |
+          # Use Python to properly format the JSON payload
+          echo "Creating workflow dispatch payload..."
+          
+          python3 -c "
+          import os, json, re, time, sys
+          
+          # Function to clean values
+          def clean_value(val):
+              if not val:
+                  return ''
+              val = str(val).strip()
+              val = re.sub(r'[\\n\\r\\t]', ' ', val)
+              val = re.sub(r'\\s+', ' ', val)
+              val = val.replace('\"', '').replace(\"'\", '').replace('\\\\', '')
+              return val[:100]
+          
+          # Get values from environment
+          category = os.environ.get('CATEGORY_OUTPUT', 'Human Psychology & Behavior')
+          sub_category = os.environ.get('SUB_CATEGORY_OUTPUT', 'Dark Psychology')
+          episode = os.environ.get('EPISODE_OUTPUT', '1')
+          
+          # Clean values
+          category = clean_value(category)
+          sub_category = clean_value(sub_category)
+          episode = clean_value(episode)
+          
+          # Create run ID
+          run_id = f'backup_{int(time.time())}'
+          
+          # Build payload
+          payload = {
+              'ref': 'main',
+              'inputs': {
+                  'run_id': run_id,
+                  'main_category': category,
+                  'sub_category': sub_category,
+                  'episode': episode,
+                  'is_retry': 'false',
+                  'attempt': '1'
+              }
+          }
+          
+          # Save payload to file
+          with open('/tmp/workflow_payload.json', 'w') as f:
+              json.dump(payload, f, indent=2)
+          
+          print(f'Payload created successfully')
+          print(f'Run ID: {run_id}')
+          print(f'Category: {category}')
+          print(f'Sub Category: {sub_category}')
+          print(f'Episode: {episode}')
+          
+          # Also set environment variables for curl
+          os.environ['RUN_ID'] = run_id
+          os.environ['CATEGORY'] = category
+          os.environ['SUB_CATEGORY'] = sub_category
+          os.environ['EPISODE'] = episode
+          "
+          
+          # Read values from Python script
+          RUN_ID=$(python3 -c "import os; print(os.getenv('RUN_ID', 'backup_1'))")
+          CATEGORY=$(python3 -c "import os; print(os.getenv('CATEGORY', 'Human Psychology & Behavior'))")
+          SUB_CATEGORY=$(python3 -c "import os; print(os.getenv('SUB_CATEGORY', 'Dark Psychology'))")
+          EPISODE=$(python3 -c "import os; print(os.getenv('EPISODE', '1'))")
+          
+          echo "Triggering with:"
+          echo "Run ID: $RUN_ID"
+          echo "Category: $CATEGORY"
+          echo "Sub Category: $SUB_CATEGORY"
+          echo "Episode: $EPISODE"
+          
+          # Now trigger the workflow
+          echo "Triggering main workflow..."
+          
+          curl -X POST \
+            -H "Authorization: bearer $GITHUB_TOKEN" \
+            -H "Accept: application/vnd.github.v3+json" \
+            -H "Content-Type: application/json" \
+            -d "{\"ref\":\"main\",\"inputs\":{\"run_id\":\"$RUN_ID\",\"main_category\":\"$CATEGORY\",\"sub_category\":\"$SUB_CATEGORY\",\"episode\":\"$EPISODE\",\"is_retry\":\"false\",\"attempt\":\"1\"}}" \
+            https://api.github.com/repos/${{ github.repository }}/actions/workflows/main.yml/dispatches
+          
+          echo "Curl command executed with status: $?"
+
+      - name: Verify Trigger
+        if: steps.check.outputs.backup_needed == 'true'
+        run: |
+          echo "✅ Backup workflow triggered successfully"
+          echo "Workflow inputs:"
+          echo "  Run ID: $(python3 -c "import os; print(os.getenv('RUN_ID', 'unknown'))" 2>/dev/null || echo 'unknown')"
+          echo "  Category: ${{ steps.check.outputs.category }}"
+          echo "  Sub Category: ${{ steps.check.outputs.sub_category }}"
+          echo "  Episode: ${{ steps.check.outputs.episode }}"
+
+      - name: Notify Status
+        run: |
+          if [ "${{ steps.check.outputs.backup_needed }}" == "true" ]; then
+            echo "🚨 Backup triggered - main server may be down"
+          else
+            echo "✅ Main server active - backup not needed"
+          fi

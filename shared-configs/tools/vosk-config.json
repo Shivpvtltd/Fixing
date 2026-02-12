@@ -1,0 +1,24 @@
+{
+  "model": {
+    "name": "vosk-model-small-hi-0.22",
+    "language": "hi",
+    "size": "small",
+    "downloadUrl": "https://alphacephei.com/vosk/models/vosk-model-small-hi-0.22.zip"
+  },
+  "transcription": {
+    "sampleRate": 16000,
+    "wordTimestamps": true,
+    "maxAlternatives": 1
+  },
+  "captionGeneration": {
+    "format": "srt",
+    "maxWordsPerLine": 6,
+    "minDuration": 1.0,
+    "maxDuration": 5.0,
+    "position": "center"
+  },
+  "output": {
+    "includeConfidence": true,
+    "minConfidence": 0.7
+  }
+}

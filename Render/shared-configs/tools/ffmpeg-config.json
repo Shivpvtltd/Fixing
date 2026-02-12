@@ -1,0 +1,86 @@
+{
+  "longVideo": {
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "frameRate": 30,
+    "videoCodec": "libx264",
+    "audioCodec": "aac",
+    "videoBitrate": "8M",
+    "audioBitrate": "192k",
+    "audioSampleRate": 48000,
+    "pixelFormat": "yuv420p",
+    "preset": "medium",
+    "crf": 23,
+    "movflags": "+faststart",
+    "maxrate": "12M",
+    "bufsize": "24M"
+  },
+  "shortVideo": {
+    "resolution": {
+      "width": 1080,
+      "height": 1920
+    },
+    "frameRate": 30,
+    "videoCodec": "libx264",
+    "audioCodec": "aac",
+    "videoBitrate": "4M",
+    "audioBitrate": "192k",
+    "audioSampleRate": 48000,
+    "pixelFormat": "yuv420p",
+    "preset": "fast",
+    "crf": 23,
+    "movflags": "+faststart"
+  },
+  "transitions": {
+    "crossfade": {
+      "duration": 0.5,
+      "type": "fade"
+    },
+    "zoom": {
+      "enabled": true,
+      "min": 1.0,
+      "max": 1.3,
+      "increment": 0.0015
+    }
+  },
+  "captions": {
+    "format": "ass",
+    "style": {
+      "fontName": "Montserrat Bold",
+      "fontSize": 68,
+      "primaryColor": "&H00FFFFFF",
+      "outlineColor": "&H00000000",
+      "backColor": "&H00000000",
+      "bold": false,
+      "italic": false,
+      "outline": 4,
+      "shadow": 0,
+      "alignment": 10,
+      "marginL": 100,
+      "marginR": 100,
+      "marginV": 540
+    },
+    "emphasisStyle": {
+      "fontSize": 72,
+      "primaryColor": "&H0000FFFF",
+      "bold": true,
+      "scaleX": 105,
+      "scaleY": 105,
+      "outline": 5,
+      "shadow": 2
+    }
+  },
+  "audio": {
+    "normalization": {
+      "targetLevel": -14,
+      "truePeak": -1
+    },
+    "backgroundMusic": {
+      "volume": -20,
+      "ducking": true,
+      "duckingThreshold": -30
+    }
+  }
+}

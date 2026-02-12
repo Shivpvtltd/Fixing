@@ -1,0 +1,65 @@
+{
+  "api": {
+    "provider": "stability-ai",
+    "baseUrl": "https://api.stability.ai/v2beta/stable-image/generate/sd3",
+    "timeout": 120
+  },
+  "model": {
+    "name": "stable-diffusion-xl-1024-v1-0",
+    "version": "sd3"
+  },
+  "generation": {
+    "width": 1280,
+    "height": 720,
+    "steps": 40,
+    "cfgScale": 7.5,
+    "samples": 2,
+    "stylePreset": "Cinematic"
+  },
+  "thumbnailPrompts": {
+    "psychology": {
+      "base": "Split face showing fake smile vs real emotion, dark mysterious background, dramatic side lighting, cinematic composition, eye-catching colors, 4k detailed, youtube thumbnail style, text space on left third",
+      "negative": "blurry, low quality, watermark, distorted face, boring, plain background, cluttered, cartoon, anime"
+    },
+    "history": {
+      "base": "Ancient Indian manuscript burning with hidden door opening, mysterious golden light emerging, dust particles in air, historical revelation moment, dramatic shadows, youtube thumbnail style, 4k detailed",
+      "negative": "modern elements, blurry, low quality, cartoon, anime, watermark"
+    },
+    "politics": {
+      "base": "Hand pulling strings of puppet politician, crowd silhouette in background, red and dark blue color scheme, conspiracy theme, dramatic lighting, youtube thumbnail style, 4k detailed",
+      "negative": "real politician faces, blurry, low quality, watermark, cartoon"
+    },
+    "business": {
+      "base": "Businessman silhouette sitting on throne made of money and gears, dark golden and black theme, success visualization, cinematic lighting, youtube thumbnail style, 4k detailed",
+      "negative": "blurry, low quality, cartoon, cluttered background, watermark"
+    },
+    "education": {
+      "base": "Broken school building with light coming through cracks, student silhouette looking at bright future, metaphorical transformation, dramatic lighting, youtube thumbnail style, 4k detailed",
+      "negative": "blurry, low quality, cartoon, watermark, cluttered"
+    },
+    "society": {
+      "base": "Two worlds divided - rich vs poor, stark contrast, social inequality visualization, dramatic lighting, emotional impact, youtube thumbnail style, 4k detailed",
+      "negative": "blurry, low quality, cartoon, watermark, offensive imagery"
+    },
+    "communication": {
+      "base": "Person speaking with powerful sound waves, confident posture, microphone, spotlight effect, public speaking visualization, youtube thumbnail style, 4k detailed",
+      "negative": "blurry, low quality, cartoon, watermark, cluttered background"
+    },
+    "life": {
+      "base": "Person at crossroads with multiple paths, life choices visualization, dramatic sunset lighting, contemplative mood, youtube thumbnail style, 4k detailed",
+      "negative": "blurry, low quality, cartoon, watermark, plain background"
+    }
+  },
+  "fallback": {
+    "enabled": true,
+    "method": "template",
+    "backgroundColor": "#1a1a2e",
+    "accentColor": "#ffd700",
+    "textColor": "#ffffff"
+  },
+  "output": {
+    "format": "jpeg",
+    "quality": 95,
+    "maxSize": 2097152
+  }
+}

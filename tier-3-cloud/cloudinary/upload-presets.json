@@ -1,0 +1,52 @@
+{
+  "presets": {
+    "videos": {
+      "folder": "yt-autopilot/videos",
+      "resource_type": "video",
+      "access_mode": "public",
+      "overwrite": true,
+      "invalidate": true,
+      "eager": [
+        {
+          "format": "mp4",
+          "video_codec": "h264",
+          "audio_codec": "aac"
+        }
+      ]
+    },
+    "thumbnails": {
+      "folder": "yt-autopilot/thumbnails",
+      "resource_type": "image",
+      "access_mode": "public",
+      "overwrite": true,
+      "invalidate": true,
+      "transformation": [
+        {
+          "width": 1280,
+          "height": 720,
+          "crop": "fill",
+          "quality": "auto:best"
+        }
+      ]
+    },
+    "audio": {
+      "folder": "yt-autopilot/audio",
+      "resource_type": "video",
+      "access_mode": "public",
+      "overwrite": true
+    },
+    "temp": {
+      "folder": "yt-autopilot/temp",
+      "resource_type": "auto",
+      "access_mode": "public",
+      "overwrite": true,
+      "tags": ["temp", "auto-cleanup"]
+    }
+  },
+  "cleanup": {
+    "enabled": true,
+    "tempFolder": "yt-autopilot/temp",
+    "maxAge": 86400,
+    "schedule": "0 */6 * * *"
+  }
+}
